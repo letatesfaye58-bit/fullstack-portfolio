@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="om">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Leta Tesfaye</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+    body { background: #0f172a; color: #e5e7eb; line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+
+    header { background: linear-gradient(135deg, #2563eb, #1e40af); padding: 60px 20px; text-align: center; }
+    header h1 { font-size: 2.5rem; }
+    header p { margin-top: 10px; font-size: 1.2rem; }
+
+    nav { display: flex; justify-content: center; gap: 25px; background: #020617; padding: 15px; position: sticky; top: 0; }
+    nav a:hover { color: #38bdf8; }
+
+    section { padding: 60px 20px; max-width: 1100px; margin: auto; }
+    h2 { font-size: 2rem; margin-bottom: 20px; color: #38bdf8; }
+
+    .about { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+    .about img { width: 100%; border-radius: 16px; }
+
+    .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+    .skill { background: #020617; padding: 20px; border-radius: 14px; text-align: center; }
+
+    .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+    .project { background: #020617; padding: 20px; border-radius: 14px; }
+    .project h3 { margin-bottom: 10px; }
+
+    .contact form { display: grid; gap: 15px; max-width: 500px; }
+    input, textarea { padding: 12px; border-radius: 8px; border: none; }
+    button { padding: 12px; background: #2563eb; border: none; color: #fff; border-radius: 8px; cursor: pointer; }
+    button:hover { background: #1d4ed8; }
+
+    footer { background: #020617; text-align: center; padding: 20px; margin-top: 40px; }
+
+    @media (max-width: 768px) {
+      .about { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header id="home">
+    <h1>Leta Tesfaye</h1>
+    <p>Full‑Stack Developer | JavaScript | MongoDB | Node.js</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="about">
+      <p>Ani developer full‑stack ta'ee website fi system online ijaaru. JavaScript, Node.js, Express fi MongoDB fayyadama. Kaayyoon koo problem hiikuudhaan solution ammayyaa uumuudha.</p>
+      <img src="https://via.placeholder.com/400" alt="Profile" />
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill">HTML5 & CSS3</div>
+      <div class="skill">JavaScript (ES6+)</div>
+      <div class="skill">React</div>
+      <div class="skill">Node.js & Express</div>
+      <div class="skill">MongoDB</div>
+      <div class="skill">Git & GitHub</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>Waldaa Management System</h3>
+        <p>Dashboard, Members, Events fi Reports kan qabu system guutuu.</p>
+      </div>
+      <div class="project">
+        <h3>E‑Commerce Website</h3>
+        <p>Shopping cart, payment processing fi admin panel.</p>
+      </div>
+      <div class="project">
+        <h3>Personal Portfolio</h3>
+        <p>Website dhuunfaa developer portfolio.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form onsubmit="sendMessage(event)">
+      <input type="text" placeholder="Maqaa" required />
+      <input type="email" placeholder="Email" required />
+      <textarea rows="4" placeholder="Message"></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2026 Leta Tesfaye. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    function sendMessage(e) {
+      e.preventDefault();
+      alert('Galatoomi! Message kee ergameera (demo).');
+    }
+  </script>
+
+</body>
+</html>
